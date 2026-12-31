@@ -1,0 +1,1 @@
+URL: https://preprodmy.qima.com/secure-payment-link/OHCOxioYNba9?utm_source=order_confirmation_email
