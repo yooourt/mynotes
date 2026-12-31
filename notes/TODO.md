@@ -12,15 +12,16 @@
 - 创建文件的时候全选文件名
 
 
-
 - 编辑器的优化
     - tab 键
     - 缩进保持
     - 高亮 https://davatron5000.github.io/microlighter/
     - 交换上下两行
 
+
 - 「轻」markdown
     - 粘贴图片! 变成链接
+
 
 - 代码优化
 - 禅模式
