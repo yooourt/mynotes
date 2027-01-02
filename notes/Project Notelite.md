@@ -2,7 +2,7 @@
 - (p0) 编辑器 (核心功能)
     - 「轻」markdown
         - 高亮 [https://davatron5000.github.io/microlighter/](https://davatron5000.github.io/microlighter/)
-        - **粘贴图片! 变成链接**
+        - 粘贴图片! **变成链接**
 - (p0) 笔记同步 (核心功能)
     - Github 同步
         - 多笔记的问题
