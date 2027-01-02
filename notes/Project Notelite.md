@@ -25,9 +25,6 @@
        - 高亮 https://davatron5000.github.io/microlighter/
        - 粘贴图片! 变成链接
 
-
-
-
 - 禅模式
 - setting 改造
 - 文件加密模式 (可能是加上插件)
