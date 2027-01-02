@@ -4,10 +4,13 @@
         - 高亮 [https://davatron5000.github.io/microlighter/](https://davatron5000.github.io/microlighter/)
         - 粘贴图片! 变成链接
 - (p0) 笔记同步 (核心功能)
-    - Github 同步
-        - 多笔记的问题
-        - 空仓库会报错
-        - Sync 逻辑优化
+
+Github 同步
+
+- 多笔记的问题
+- 空仓库会报错
+- Sync 逻辑优化
+
 - (p1) 多一层目录
 - (p2) PWA
     - PWA 窗口 Title Bar 改造
