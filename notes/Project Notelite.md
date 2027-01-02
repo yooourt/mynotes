@@ -1,5 +1,14 @@
 - 代码优化
 
+- (p0) 编辑器的优化
+    - 滚动条位置
+    - tab 右缩进, shift + tab 左缩进
+    - 回车缩进保持
+    - 交换上下两行
+    - 「轻」markdown
+       - 高亮 https://davatron5000.github.io/microlighter/
+       - 粘贴图片! 变成链接
+
 
 - (p0) 笔记同步
     - Github 同步
@@ -15,15 +24,6 @@
 
 - (p4) 创建文件的时候全选文件名
 
-
-- (p0) 编辑器的优化
-    - 滚动条位置
-    - tab 右缩进, shift + tab 左缩进
-    - 回车缩进保持
-    - 交换上下两行
-    - 「轻」markdown
-       - 高亮 https://davatron5000.github.io/microlighter/
-       - 粘贴图片! 变成链接
 
 - (p2) PWA
     - PWA 窗口 Title Bar 改造
