@@ -1,10 +1,6 @@
 - (p?) 代码优化
 
 - (p0) 编辑器 (核心功能)
-    - 滚动条位置 ✅
-    - tab 右缩进, shift + tab 左缩进 ✅
-    - 回车缩进保持 ✅
-    - 交换上下两行
     - 「轻」markdown
        - 高亮 https://davatron5000.github.io/microlighter/
        - 粘贴图片! 变成链接
