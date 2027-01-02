@@ -47,12 +47,9 @@
 
 短横命名
 
+github_pat_1
 
 validateNoteName 位置不合理
 
 
-`github_pat_
-
-1234
-
-11AFOHD2Q0xvaA94ktLEdy_EckCgf1qoLZD1TcQpCXrG7KJk6NumEZ4rTj2cHcqkJF7GY535RT0OjjFibM`
+`1AFOHD2Q0xvaA94ktLEdy_EckCgf1qoLZD1TcQpCXrG7KJk6NumEZ4rTj2cHcqkJF7GY535RT0OjjFibM`
