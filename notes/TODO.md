@@ -38,8 +38,3 @@
 - PC 客户端 title bar 删除
 - 取消文件选择的
 
-
-短横命名
-
-validateNoteName 位置不合理
-
