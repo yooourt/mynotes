@@ -18,7 +18,7 @@
 
 - (p0) 编辑器的优化
     - tab 右缩进, shift + tab 左缩进
-    - 缩进保持
+    - 回车缩进保持
     - 高亮 https://davatron5000.github.io/microlighter/
     - 交换上下两行
     - 「轻」markdown
