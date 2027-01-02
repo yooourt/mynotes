@@ -14,7 +14,7 @@
 - (p1) 多一层目录
 
 - (p2) PWA
-    - PWA 窗口 Title Bar 改造
+    - ~~PWA 窗口 Title Bar 改造~~
 
 - (p2) 禅模式
 
