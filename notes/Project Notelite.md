@@ -14,7 +14,7 @@
 
 - (p2) PWA
     - PWA 窗口 Title Bar 改造
-    
+
 - (p2) 禅模式
 
 - (p2) Ctrl + E 功能
