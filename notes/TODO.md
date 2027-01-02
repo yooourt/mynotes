@@ -16,7 +16,7 @@
 - (p4) 创建文件的时候全选文件名
 
 
-- 编辑器的优化
+- (p0) 编辑器的优化
     - tab 键
     - 缩进保持
     - 高亮 https://davatron5000.github.io/microlighter/
