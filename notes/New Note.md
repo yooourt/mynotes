@@ -3,4 +3,3 @@ https://preprodmy.qima.com/secure-payment-link/OHCOxioYNba9?utm_source=order_con
 https://preprodmy.qima.com/secure-payment-link/DHX5w3nbQKIl?utm_source=order_confirmation_email
 
 
-
