@@ -17,7 +17,7 @@
 
 
 - (p0) 编辑器的优化
-    - tab 键缩进, shift + tab 反缩进
+    - tab 缩进, shift + tab 反缩进
     - 缩进保持
     - 高亮 https://davatron5000.github.io/microlighter/
     - 交换上下两行
